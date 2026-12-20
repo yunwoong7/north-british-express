@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="22" viewBox="0 0 88 22" role="img" aria-labelledby="title">
+  <title id="title">Python · bpy</title>
+  <clipPath id="edges"><rect width="88" height="22" rx="4"/></clipPath>
+  <g clip-path="url(#edges)">
+    <rect width="53" height="22" fill="#343a40"/>
+    <rect x="53" width="35" height="22" fill="#276184"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="12" text-anchor="middle" fill="#fff">
+    <text x="26.5" y="15">Python</text>
+    <text x="70.5" y="15">bpy</text>
+  </g>
+</svg>

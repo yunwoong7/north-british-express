@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="115" height="22" viewBox="0 0 115 22" role="img" aria-labelledby="title">
+  <title id="title">Blender · 5.2 LTS</title>
+  <clipPath id="edges"><rect width="115" height="22" rx="4"/></clipPath>
+  <g clip-path="url(#edges)">
+    <rect width="58" height="22" fill="#343a40"/>
+    <rect x="58" width="57" height="22" fill="#a34816"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="12" text-anchor="middle" fill="#fff">
+    <text x="29" y="15">Blender</text>
+    <text x="86.5" y="15">5.2 LTS</text>
+  </g>
+</svg>

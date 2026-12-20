@@ -1,0 +1,19 @@
+# Local work predating this film
+/local-studies/
+name-stone/
+first-stone/
+
+# Temporary renders, downloaded survey tiles, and Blender backup files
+/build/
+*.blend[0-9]*
+*.blend@
+*.autosave
+
+# Local tooling and OS files
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.env
+.env.*

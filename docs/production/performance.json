@@ -1,0 +1,789 @@
+{
+  "title": "North British Express · The Forth Bridge, 1890",
+  "native_master": [
+    3840,
+    2160
+  ],
+  "duration_seconds": 32,
+  "fps": 24,
+  "presentation_frames": 768,
+  "shots": 10,
+  "scene": {
+    "objects": 190,
+    "mesh_faces": 3805201,
+    "images": {
+      "kloppenheim_06_puresky_2k.hdr": {
+        "packed": true,
+        "pixels": [
+          2048,
+          1024
+        ],
+        "source": "FILE"
+      },
+      "NBR | boiler wash, exhaust and mineral traces": {
+        "packed": true,
+        "pixels": [
+          1536,
+          1024
+        ],
+        "source": "FILE"
+      },
+      "rock_face_03_Diffuse.jpg": {
+        "packed": true,
+        "pixels": [
+          2048,
+          2048
+        ],
+        "source": "FILE"
+      },
+      "Rolled plate • Diffuse": {
+        "packed": true,
+        "pixels": [
+          768,
+          768
+        ],
+        "source": "FILE"
+      },
+      "Rolled plate • Displacement": {
+        "packed": true,
+        "pixels": [
+          768,
+          768
+        ],
+        "source": "FILE"
+      },
+      "Rolled plate • Rough": {
+        "packed": true,
+        "pixels": [
+          768,
+          768
+        ],
+        "source": "FILE"
+      }
+    },
+    "markers": [
+      [
+        1,
+        "01 · Closing the rivet"
+      ],
+      [
+        57,
+        "02 · Over the Forth"
+      ],
+      [
+        145,
+        "03 · Up train, approaching"
+      ],
+      [
+        231,
+        "04 · The engine"
+      ],
+      [
+        333,
+        "05 · Two driving axles"
+      ],
+      [
+        411,
+        "06 · The footplate"
+      ],
+      [
+        477,
+        "07 · Crossing the lattice"
+      ],
+      [
+        573,
+        "08a · The railway above the tide"
+      ],
+      [
+        617,
+        "08b · The fixed bearing"
+      ],
+      [
+        667,
+        "09 · The Firth of Forth"
+      ]
+    ],
+    "front_tracking_visible_landmarks_min_out_of_8": 8,
+    "front_tracking_total_frames_checked": 102
+  },
+  "cloud": {
+    "width": 3840,
+    "height": 2160,
+    "maximum_samples": 96,
+    "adaptive_min_samples": 12,
+    "adaptive_threshold": 0.031,
+    "delivery_segments": 36,
+    "devices_per_delivered_segment": {
+      "NVIDIA A10G / OPTIX": 36
+    },
+    "render_seconds_sum_for_delivered_segments": 26215.737,
+    "physical_elapsed_seconds_first_submission_to_last_approved_output": 2872.0,
+    "passes": [
+      {
+        "label": "opening",
+        "submitted_utc": "2026-12-19T14:41:48+00:00",
+        "last_included_segment_saved_utc": "2026-12-19T14:51:04+00:00",
+        "submit_to_last_included_output_seconds": 556.0,
+        "estimated_first_worker_delay_seconds": 192.2,
+        "segments": [
+          {
+            "index": 0,
+            "generation": "opening",
+            "frames": [
+              1,
+              19
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 359.536,
+            "worker_seconds": 363.7,
+            "output_utc": "2026-12-19T14:51:04+00:00"
+          },
+          {
+            "index": 1,
+            "generation": "opening",
+            "frames": [
+              20,
+              37
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 323.353,
+            "worker_seconds": 327.6,
+            "output_utc": "2026-12-19T14:50:36+00:00"
+          },
+          {
+            "index": 2,
+            "generation": "opening",
+            "frames": [
+              38,
+              56
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 335.458,
+            "worker_seconds": 339.6,
+            "output_utc": "2026-12-19T14:50:41+00:00"
+          },
+          {
+            "index": 3,
+            "generation": "opening",
+            "frames": [
+              57,
+              78
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 160.487,
+            "worker_seconds": 164.9,
+            "output_utc": "2026-12-19T14:48:03+00:00"
+          },
+          {
+            "index": 4,
+            "generation": "opening",
+            "frames": [
+              79,
+              100
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 177.816,
+            "worker_seconds": 182.2,
+            "output_utc": "2026-12-19T14:48:24+00:00"
+          },
+          {
+            "index": 5,
+            "generation": "opening",
+            "frames": [
+              101,
+              122
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 187.393,
+            "worker_seconds": 191.8,
+            "output_utc": "2026-12-19T14:48:12+00:00"
+          },
+          {
+            "index": 6,
+            "generation": "opening",
+            "frames": [
+              123,
+              144
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 189.502,
+            "worker_seconds": 193.9,
+            "output_utc": "2026-12-19T14:48:15+00:00"
+          }
+        ]
+      },
+      {
+        "label": "archive profile",
+        "submitted_utc": "2026-12-19T15:02:35+00:00",
+        "last_included_segment_saved_utc": "2026-12-19T15:29:40+00:00",
+        "submit_to_last_included_output_seconds": 1625.0,
+        "estimated_first_worker_delay_seconds": 97.1,
+        "segments": [
+          {
+            "index": 0,
+            "generation": "archive profile",
+            "frames": [
+              145,
+              166
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 724.529,
+            "worker_seconds": 728.5,
+            "output_utc": "2026-12-19T15:16:25+00:00"
+          },
+          {
+            "index": 1,
+            "generation": "archive profile",
+            "frames": [
+              167,
+              187
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 756.977,
+            "worker_seconds": 760.9,
+            "output_utc": "2026-12-19T15:16:59+00:00"
+          },
+          {
+            "index": 2,
+            "generation": "archive profile",
+            "frames": [
+              188,
+              209
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 880.467,
+            "worker_seconds": 884.3,
+            "output_utc": "2026-12-19T15:19:01+00:00"
+          },
+          {
+            "index": 3,
+            "generation": "archive profile",
+            "frames": [
+              210,
+              230
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 980.978,
+            "worker_seconds": 984.9,
+            "output_utc": "2026-12-19T15:20:37+00:00"
+          },
+          {
+            "index": 4,
+            "generation": "archive profile",
+            "frames": [
+              231,
+              250
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 1075.185,
+            "worker_seconds": 1079.1,
+            "output_utc": "2026-12-19T15:22:15+00:00"
+          },
+          {
+            "index": 5,
+            "generation": "archive profile",
+            "frames": [
+              251,
+              271
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 1109.6,
+            "worker_seconds": 1113.5,
+            "output_utc": "2026-12-19T15:22:46+00:00"
+          },
+          {
+            "index": 6,
+            "generation": "archive profile",
+            "frames": [
+              272,
+              291
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 982.865,
+            "worker_seconds": 986.7,
+            "output_utc": "2026-12-19T15:20:44+00:00"
+          },
+          {
+            "index": 7,
+            "generation": "archive profile",
+            "frames": [
+              292,
+              312
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 1212.231,
+            "worker_seconds": 1216.1,
+            "output_utc": "2026-12-19T15:24:32+00:00"
+          },
+          {
+            "index": 8,
+            "generation": "archive profile",
+            "frames": [
+              313,
+              332
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 1194.26,
+            "worker_seconds": 1198.5,
+            "output_utc": "2026-12-19T15:26:24+00:00"
+          },
+          {
+            "index": 9,
+            "generation": "archive profile",
+            "frames": [
+              333,
+              352
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 1110.648,
+            "worker_seconds": 1114.5,
+            "output_utc": "2026-12-19T15:22:51+00:00"
+          },
+          {
+            "index": 10,
+            "generation": "archive profile",
+            "frames": [
+              353,
+              371
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 1380.218,
+            "worker_seconds": 1384.4,
+            "output_utc": "2026-12-19T15:29:40+00:00"
+          },
+          {
+            "index": 11,
+            "generation": "archive profile",
+            "frames": [
+              372,
+              391
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 1130.387,
+            "worker_seconds": 1134.6,
+            "output_utc": "2026-12-19T15:25:53+00:00"
+          },
+          {
+            "index": 12,
+            "generation": "archive profile",
+            "frames": [
+              392,
+              410
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 927.849,
+            "worker_seconds": 932.0,
+            "output_utc": "2026-12-19T15:23:42+00:00"
+          },
+          {
+            "index": 13,
+            "generation": "archive profile",
+            "frames": [
+              411,
+              432
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 1155.309,
+            "worker_seconds": 1159.1,
+            "output_utc": "2026-12-19T15:23:37+00:00"
+          },
+          {
+            "index": 14,
+            "generation": "archive profile",
+            "frames": [
+              433,
+              454
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 1141.029,
+            "worker_seconds": 1144.9,
+            "output_utc": "2026-12-19T15:23:22+00:00"
+          },
+          {
+            "index": 15,
+            "generation": "archive profile",
+            "frames": [
+              455,
+              476
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 1110.729,
+            "worker_seconds": 1114.6,
+            "output_utc": "2026-12-19T15:22:48+00:00"
+          },
+          {
+            "index": 16,
+            "generation": "archive profile",
+            "frames": [
+              477,
+              500
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 1130.38,
+            "worker_seconds": 1134.5,
+            "output_utc": "2026-12-19T15:23:08+00:00"
+          },
+          {
+            "index": 17,
+            "generation": "archive profile",
+            "frames": [
+              501,
+              524
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 1224.316,
+            "worker_seconds": 1228.6,
+            "output_utc": "2026-12-19T15:26:54+00:00"
+          },
+          {
+            "index": 18,
+            "generation": "archive profile",
+            "frames": [
+              525,
+              548
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 1144.394,
+            "worker_seconds": 1148.3,
+            "output_utc": "2026-12-19T15:23:25+00:00"
+          },
+          {
+            "index": 19,
+            "generation": "archive profile",
+            "frames": [
+              549,
+              572
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 985.85,
+            "worker_seconds": 989.9,
+            "output_utc": "2026-12-19T15:20:46+00:00"
+          },
+          {
+            "index": 20,
+            "generation": "archive profile",
+            "frames": [
+              573,
+              594
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 443.652,
+            "worker_seconds": 447.9,
+            "output_utc": "2026-12-19T15:15:48+00:00"
+          },
+          {
+            "index": 21,
+            "generation": "archive profile",
+            "frames": [
+              595,
+              616
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 439.417,
+            "worker_seconds": 443.7,
+            "output_utc": "2026-12-19T15:14:22+00:00"
+          },
+          {
+            "index": 22,
+            "generation": "archive profile",
+            "frames": [
+              617,
+              641
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 496.612,
+            "worker_seconds": 500.8,
+            "output_utc": "2026-12-19T15:15:19+00:00"
+          },
+          {
+            "index": 23,
+            "generation": "archive profile",
+            "frames": [
+              642,
+              666
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 493.916,
+            "worker_seconds": 498.2,
+            "output_utc": "2026-12-19T15:14:44+00:00"
+          },
+          {
+            "index": 24,
+            "generation": "archive profile",
+            "frames": [
+              667,
+              686
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 250.751,
+            "worker_seconds": 255.2,
+            "output_utc": "2026-12-19T15:14:45+00:00"
+          },
+          {
+            "index": 25,
+            "generation": "archive profile",
+            "frames": [
+              687,
+              707
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 246.925,
+            "worker_seconds": 251.4,
+            "output_utc": "2026-12-19T15:16:32+00:00"
+          },
+          {
+            "index": 26,
+            "generation": "archive profile",
+            "frames": [
+              708,
+              727
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 247.617,
+            "worker_seconds": 251.7,
+            "output_utc": "2026-12-19T15:17:01+00:00"
+          },
+          {
+            "index": 27,
+            "generation": "archive profile",
+            "frames": [
+              728,
+              748
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 259.039,
+            "worker_seconds": 263.5,
+            "output_utc": "2026-12-19T15:12:43+00:00"
+          },
+          {
+            "index": 28,
+            "generation": "archive profile",
+            "frames": [
+              749,
+              768
+            ],
+            "hardware": "NVIDIA A10G / OPTIX",
+            "blender": "5.2.4 LTS",
+            "render_seconds": 246.062,
+            "worker_seconds": 250.5,
+            "output_utc": "2026-12-19T15:14:40+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "master_assembly": {
+    "file": "film/north-british-express-4k.mp4",
+    "size": [
+      3840,
+      2160
+    ],
+    "frames": 768,
+    "duration_seconds": 32.0,
+    "audio_hz": 48000,
+    "seconds": 182.67,
+    "bytes": 236307269
+  },
+  "small_copy": {
+    "source": "film/north-british-express-4k.mp4",
+    "size": [
+      1920,
+      1080
+    ],
+    "seconds": 36.352,
+    "bytes": 50104351,
+    "audio": "Remux of final master AAC stream"
+  },
+  "master_validation": {
+    "edition": "4K",
+    "file": "film/north-british-express-4k.mp4",
+    "file_bytes": 236307269,
+    "stream_count": 2,
+    "duration_seconds": 32.0,
+    "video": {
+      "codec": "h264",
+      "resolution": [
+        3840,
+        2160
+      ],
+      "pix_fmt": "yuv420p",
+      "fps": 24,
+      "decoded_frames": 768,
+      "first_frame_pts_s": 0.0,
+      "last_frame_pts_s": 31.958333333333332,
+      "all_frame_pts_are_exactly_regular": true,
+      "colour_space_primaries_transfer_range": [
+        "bt709",
+        "bt709",
+        "bt709",
+        "tv"
+      ],
+      "luma_mean_8bit_range": [
+        24.57610544217687,
+        156.38531037414967
+      ],
+      "minimum_frame_luma_std": 21.751046608908858,
+      "minimum_frame_luma_p96_minus_p04": 60.0,
+      "adjacent_224x126_luma_mad_range": [
+        0.10487528344671201,
+        88.23862670068027
+      ],
+      "small_motion_below_0.01_frames": [],
+      "blank_frames": [],
+      "duplicate_frames": []
+    },
+    "audio": {
+      "codec": "aac",
+      "duration_s": 32.0,
+      "channels": 2,
+      "sample_rate_hz": 48000,
+      "samples_per_channel_decoded": 1536000,
+      "sample_peak_dbfs": -0.178,
+      "quarter_second_rms_dbfs_range": [
+        -41.28,
+        -10.99
+      ],
+      "integrated_lufs": -18.56,
+      "true_peak_dbtp": -0.15,
+      "loudness_range_lu": 12.0
+    },
+    "selected_hero_frame": 291,
+    "four_scene_frames": [
+      291,
+      392,
+      447,
+      645
+    ],
+    "filmstrip_frames": [
+      42,
+      116,
+      205,
+      300,
+      392,
+      447,
+      532,
+      605,
+      645,
+      747
+    ]
+  },
+  "preview_validation": {
+    "edition": "1080p",
+    "file": "film/north-british-express-1080p.mp4",
+    "file_bytes": 50104351,
+    "stream_count": 2,
+    "duration_seconds": 32.0,
+    "video": {
+      "codec": "h264",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "pix_fmt": "yuv420p",
+      "fps": 24,
+      "decoded_frames": 768,
+      "first_frame_pts_s": 0.0,
+      "last_frame_pts_s": 31.958333333333332,
+      "all_frame_pts_are_exactly_regular": true,
+      "colour_space_primaries_transfer_range": [
+        "bt709",
+        "bt709",
+        "bt709",
+        "tv"
+      ],
+      "luma_mean_8bit_range": [
+        24.590065192743765,
+        156.39611678004536
+      ],
+      "minimum_frame_luma_std": 21.75916200346257,
+      "minimum_frame_luma_p96_minus_p04": 60.0,
+      "adjacent_224x126_luma_mad_range": [
+        0.05824829931972789,
+        88.20585317460318
+      ],
+      "small_motion_below_0.01_frames": [],
+      "blank_frames": [],
+      "duplicate_frames": []
+    },
+    "audio": {
+      "codec": "aac",
+      "duration_s": 32.0,
+      "channels": 2,
+      "sample_rate_hz": 48000,
+      "samples_per_channel_decoded": 1536000,
+      "sample_peak_dbfs": -0.178,
+      "quarter_second_rms_dbfs_range": [
+        -41.28,
+        -10.99
+      ],
+      "integrated_lufs": -18.56,
+      "true_peak_dbtp": -0.15,
+      "loudness_range_lu": 12.0
+    },
+    "selected_hero_frame": 292,
+    "four_scene_frames": [
+      292,
+      392,
+      447,
+      645
+    ],
+    "filmstrip_frames": [
+      42,
+      116,
+      205,
+      300,
+      392,
+      447,
+      532,
+      605,
+      645,
+      747
+    ]
+  },
+  "measurement_scope": "The film uses 7 opening segments from the first batch and 29 segments from the revised locomotive batch. Inclusive wall time spans their submissions, revisions, AWS scheduling and S3 output. Worker compute sums in this file cover only delivered sections; they omit superseded trial frames and are not billing totals. S3 result timestamps are service-side completion proxies. Master assembly, local downloads, 1080p encoding and validation are separate. The 1080p file is a downsample of the accepted 4K master. Timing is not GPU time multiplied by device count.",
+  "sha256": {
+    "scenes/north-british-express.blend": "0ce5be02695c5d29cc940f0baf4772556f1eea0af60ae40c7c34cde3b156f189",
+    "film/north-british-express-4k.mp4": "1af2877eb86fe053b5f9f3d3e7c5947894efb49dee11d81ec9cb10487f4fef4f",
+    "film/north-british-express-1080p.mp4": "94e2181e4993d1a93f97163cb3909b58bd89d8249f6d1b30944d897ae557b149",
+    "scenes/forth-bridge-base.blend": "f9cb2c501f069fe065d0f6291689a1fa81a7f3effbc00037e27cc1cf636c0bcf"
+  },
+  "packaging": {
+    "rendered_scene_sha256": "6744222adf8f383591a73bd3c699be32c0a1d95e8f3dec56c272782e086f02e4",
+    "note": "The delivered Blender files were re-saved to point their packed sky and rock images at the assets directory. The film encodes are the measured production files."
+  }
+}
