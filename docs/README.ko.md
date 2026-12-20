@@ -1,10 +1,39 @@
-# North British Express
+<p align="center">
+  <img src="images/project-mark.svg" alt="세 개의 주탑을 잇는 포스교" width="120">
+</p>
 
-![Made with Astra 6.2](badges/astra.svg) ![Python · bpy](badges/python.svg) ![Blender 5.2 LTS](badges/blender.svg)
+<h1 align="center">North British Express</h1>
 
-[English](../README.md) · **한국어** · [日本語](README.ja.md)
+<p align="center">
+  <strong>1890년 무렵, 스코틀랜드 포스교를 건너는 증기열차를 따라가는 4K 단편.</strong>
+</p>
 
-스코틀랜드 포스교를 건너는 1890년 무렵의 증기열차를 담은 32초 단편이다. 교량은 W. 웨스트호펜의 당시 도면으로 조립했고, 기관차의 윤곽은 Historic Environment Scotland 소장 사진 DP 108475에 맞췄다. 달군 리벳이 눌리는 순간부터 커다란 구동륜이 한 바퀴 도는 모습까지, 열 컷은 같은 3D 공간에서 이어진다. Astra 6.2로 Blender Python 스크립트를 작성·수정하고 Cycles로 4K 렌더했다.
+<p align="center">
+  <a href="#라이선스"><img src="badges/license.svg" alt="License: MIT / CC BY 4.0"></a>
+  <img src="badges/astra.svg" alt="Made with Astra 6.2">
+  <img src="badges/python.svg" alt="Python · bpy">
+  <img src="badges/blender.svg" alt="Blender 5.2 LTS">
+</p>
+
+<p align="center">
+  <a href="../README.md">English</a> | <strong>한국어</strong> | <a href="README.ja.md">日本語</a>
+</p>
+
+<p align="center">
+  <a href="#작품-소개">작품 소개</a> |
+  <a href="#제작-자료와-에셋-크레디트">제작 자료</a> |
+  <a href="#장면을-만든-과정">제작 과정</a> |
+  <a href="#열-컷-살펴보기">장면 안내</a> |
+  <a href="#blender-장면-열기와-렌더링">다시 렌더하기</a> |
+  <a href="#영상-사양과-렌더-시간">렌더 시간</a> |
+  <a href="#라이선스">라이선스</a>
+</p>
+
+---
+
+## 작품 소개
+
+영상은 유압 공구가 달군 리벳의 끝을 둥글게 눌러 펴는 장면으로 시작한다. 강 위에서 철골이 맞물리고 열차가 들어서면, 카메라는 구동륜을 따라 운전실 안으로 향한다. 포스교는 W. 웨스트호펜의 도면을, 기관차는 Historic Environment Scotland 소장 사진 DP 108475를 참고해 모델링했다. Astra 6.2로 Python 스크립트를 작성하고 다듬어 열 컷을 하나의 Blender 장면에 구성했다. 32초 분량의 영상은 Cycles로 렌더링했다.
 
 ![달군 리벳에서 포스교 전경까지 이어지는 32초 단편 전체.](images/film-preview.webp)
 
@@ -14,66 +43,74 @@
 
 ## 제작 자료와 에셋 크레디트
 
-교량은 W. 웨스트호펜의 1890년 기술서 『The Forth Bridge』를 바탕으로 만들었다. 42쪽 그림 89–94에는 화강암 교각 위에서 철골이 만나는 모습이, 61쪽 그림 155–156에는 구동륜 아래를 지나는 레일의 빈 단면과 이음판, 티크 침목이 그려져 있다. 기관차는 Historic Environment Scotland의 기록 사진 DP 108475와 비슷한 각도로 대조해 운전실 입구의 곡선, 큰 바퀴를 따라 이어지는 덮개, 아래로 벌어지는 연기실 받침을 맞췄다. 도장 색은 흑백 사진을 바탕으로 해석했다. [교량 도면 원문](production/credits.md#drawings-used-in-the-model) · [기관차 기록 사진](https://blog.historicenvironment.scot/2017/05/six-fun-facts-forth-bridge/) · 교량 전체 측면도·평면도, 도판 III ([왼쪽](https://en.wikisource.org/wiki/Page:Forth_Bridge_%281890%29.djvu/86) · [오른쪽](https://en.wikisource.org/wiki/Page:Forth_Bridge_%281890%29.djvu/87))
+웨스트호펜의 1890년 기술서 『The Forth Bridge』 42쪽 그림 89–94에는 화강암 교각 위에서 철골 부재가 받침과 맞물리는 구조가 그려져 있다. 61쪽 그림 155–156에서는 속이 빈 레일 단면과 이음부 아래의 이음판, 선로를 따라 길게 놓인 티크 침목을 확인할 수 있다. 기관차 모델은 기록 사진 DP 108475에 맞춰 정면에서 약간 비껴난 위치에서 촬영했다. 두 이미지를 대조하며 운전실 입구의 곡선, 큰 바퀴 위로 길게 이어지는 덮개, 굴뚝 아래 연실에서 발판 쪽으로 넓어지는 받침의 윤곽을 다듬었다. 흑백 사진에 담기지 않은 도장 색은 촬영을 위해 정했다. [교량 도면 원문](production/credits.md#drawings-used-in-the-model) · [기관차 기록 사진](https://blog.historicenvironment.scot/2017/05/six-fun-facts-forth-bridge/) · 도판 III의 교량 전체 측면도와 평면도 ([왼쪽](https://en.wikisource.org/wiki/Page:Forth_Bridge_%281890%29.djvu/86) · [오른쪽](https://en.wikisource.org/wiki/Page:Forth_Bridge_%281890%29.djvu/87))
 
-| 1890년 도면 · 42쪽 | 영상 645프레임 · 26.83초 |
+| 1890년 기술서 42쪽 · 주탑 하부 도면 | 영상 645번째 프레임 · 26.83초 |
 | --- | --- |
 | [![웨스트호펜 기술서 42쪽. 교각 위 철골 접합부의 평면도와 단면도](images/westhofen-bedplates.png)](images/westhofen-bedplates.png) | [![영상 645프레임. 화강암 교각 위에 놓인 철골과 받침판](images/pier-bearing.jpg)](images/pier-bearing.jpg) |
 
-- **지형.** 해안선과 토지 피복은 © OpenStreetMap contributors의 자료(ODbL), 언덕 높이는 Mapzen Terrain Tiles에서 가져왔다. 현대 지형 위에 당시의 물가 마을과 방풍림을 재구성했다. [OSM 크레디트](https://www.openstreetmap.org/copyright) · [고도 자료](https://registry.opendata.aws/terrain-tiles/)
-- **표면과 빛.** 리벳 접사의 철판에는 Poly Haven의 *Rusty Metal*, 섬의 암반에는 *Rock Face 03*을 썼다. 하늘과 수면·금속에 비치는 반사광은 *Kloppenheim 06 (Pure Sky)* HDRI에서 왔다. 세 에셋 모두 CC0다. [스캔·HDRI 원작자](production/credits.md#scanned-materials-and-sky)
-- **승무원.** 얼굴은 MakeHuman Community의 CC0 인체 메시 HM08에서 머리 부분을 가공했다. 모자와 작업복, 화구 앞에서 삽을 쓰는 자세는 장면에 맞춰 만들었다. [HM08 원본](https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj)
-- **음향.** 조제프 사르댕(Joseph Sardin)이 프랑스 마르텔의 증기열차 첫 객차에서 녹음한 CC0 음원 *Steam Locomotive #2*를 사용했다. 그 주행음 위에 화면 속 밸브, 삽, 구동륜의 움직임에 맞춰 기적과 삽질 소리, 배기음을 합성했다. [열차 녹음 원본](https://bigsoundbank.com/steam-locomotive-2-s3018.html)
+- **지형.** 해안선과 숲·초지 등 지표의 분포에는 OpenStreetMap 기여자의 데이터(© OpenStreetMap contributors, ODbL)를 사용했다. 언덕의 높이는 Mapzen Terrain Tiles에서 가져왔고, 그 지형 위에 물가 마을과 방풍림을 배치했다. [OSM 크레디트](https://www.openstreetmap.org/copyright) · [고도 자료](https://registry.opendata.aws/terrain-tiles/)
+- **표면과 빛.** 리벳이 박히는 철판에는 Poly Haven의 *Rusty Metal* 스캔을, 섬의 바위에는 *Rock Face 03* 스캔을 입혔다. 수면과 금속이 주변 하늘을 반사하도록 *Kloppenheim 06 (Pure Sky)* HDRI를 환경광으로 사용했다. 세 자료 모두 CC0로 공개돼 있다. [스캔·HDRI 원작자](production/credits.md#scanned-materials-and-sky)
+- **승무원.** 기관사와 화부의 얼굴은 MakeHuman Community가 CC0로 공개한 인체 메시 HM08에서 머리 형상을 가져와 다듬었다. 모자와 작업복, 화부가 삽으로 화구에 석탄을 넣는 자세는 이 장면을 위해 만들었다. [HM08 원본](https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj)
+- **음향.** 열차가 달리는 소리에는 조제프 사르댕(Joseph Sardin)이 프랑스 마르텔의 증기열차 맨 앞 객차에서 녹음한 CC0 음원 *Steam Locomotive #2*를 썼다. 그 위에 구동륜의 회전에 맞춘 배기음, 밸브에서 증기가 빠질 때 나는 소리, 기적 소리와 화부의 삽질 소리를 얹었다. [열차 녹음 원본](https://bigsoundbank.com/steam-locomotive-2-s3018.html)
 
 [전체 출처·도면 스캔·원작자·이용 조건](production/credits.md)
 
-## 디테일을 만든 과정
+## 장면을 만든 과정
 
-1. **도면의 치수를 조립 규칙으로 옮겼다.** 1890년 기술서에서 캔틸레버 한쪽 팔의 길이 680피트와 양팔 사이 연결 경간 350피트를 가져와 미터로 환산했다. 같은 기준 좌표에서 강관·격자 부재·화강암 교각을 만들고, 시공 컷에서는 각 부재 묶음에 등장 프레임을 지정했다. 그래서 양쪽에서 뻗던 철골이 마지막에 선로 높이에서 만난다. [교량 조립 코드](../src/forth/structure.py)
-2. **기관차는 옆모습부터 맞췄다.** 기록 사진 DP 108475에 가깝게 카메라를 놓자 운전실 지붕이 길고 두 바퀴 덮개가 떨어져 보이는 차이가 드러났다. 지붕을 짧고 둥글게 말고, 큰 바퀴 위를 길게 덮는 옆판과 아래로 벌어지는 연기실 받침을 다시 만들었다. 보일러의 매연은 굴뚝 뒤쪽에, 물자국은 띠와 밸브 받침 아래에, 광택은 닦이는 옆면에 배치했다. [기관차 윤곽](../src/train/archive_profile.py) · [보일러 재질](../src/train/patina.py)
-3. **접촉하는 부품은 같은 운동식을 쓴다.** 열차가 프레임당 0.48m 전진하면 반지름 0.965m인 구동륜은 약 0.497라디안 회전한다. 두 바퀴의 크랭크핀과 이들을 잇는 연결봉을 그 각도로 움직였다. 굴뚝 배기와 소리도 바퀴 한 바퀴에 네 번, 초당 약 7.6회로 맞췄다. 기적과 실린더 배수밸브의 증기는 각각 작동하는 프레임에서만 나온다. [운동·촬영 설정](../src/photography.py) · [승무원과 증기](../src/train/life.py)
-4. **접사는 물체가 만나는 곳에 두었다.** 객차 유리를 창틀에서 약 11cm 안으로 들여 창턱에 그림자가 생기고, 사선으로 볼 때 칸막이와 차양이 보이게 했다. 운전실에는 실제 깊이를 가진 화구와 수위계를 배치해 화구 빛이 손과 배관에 닿도록 했다. 교각에서는 강철 받침판을 쌓고 고정 볼트를 박았다. 화강암의 젖은 자리는 조수면 높이를 기준으로 색과 거칠기가 함께 바뀐다. [객차 단면](../src/train/coaches.py) · [선로·교각](../src/forth/ironwork.py)
-5. **카메라와 소리를 따로 검증했다.** 기관차를 따라가는 102프레임에서는 매 프레임 카메라에서 차체의 여덟 지점까지 시선을 검사해 철골에 가리는 구간을 고쳤다. 음향에는 프랑스 마르텔에서 실제 증기열차의 첫 번째 객차에서 녹음한 주행음을 썼고, 기적·증기·석탄 삽질은 화면에 맞춰 합성했다. [102프레임 시야 검사](../scripts/check_scene.py) · [음향 제작 코드](../scripts/build_sound.py)
+1. **도면의 치수에 맞춰 다리를 조립했다.** 주탑에서 한쪽으로 뻗는 캔틸레버의 길이는 680피트이고, 마주 보는 두 끝을 잇는 경간은 350피트다. 도면의 치수를 미터로 환산했다. 이 치수를 기준으로 화강암 교각 위에 강관과 격자 부재를 배치했다. 시공 장면에서는 부재를 공정별로 묶어 나타나는 프레임을 달리했다. 탑 양쪽으로 철골이 한 구간씩 뻗고, 마지막에 가운데 경간이 연결된다. [교량 조립 코드](../src/forth/structure.py)
+2. **기관차는 차체 윤곽부터 맞췄다.** 기록 사진과 같은 방향에서 초기 모델을 보니 운전실 지붕이 너무 길고, 큰 바퀴 위 덮개 두 개가 따로 떨어져 보였다. 지붕 끝을 짧게 줄이고 둥글게 말아 올린 뒤 두 바퀴 위를 따라 이어지는 옆판을 만들었다. 보일러 재질은 위치에 따라 나눴다. 굴뚝 뒤에는 매연이 쌓이고, 띠와 밸브 받침 아래에는 물자국이 흐르며, 손이 닿아 닦이는 옆면에는 광택이 남는다. [기관차 윤곽](../src/train/archive_profile.py) · [보일러 재질](../src/train/patina.py)
+3. **바퀴의 회전각으로 연결봉의 위치를 정했다.** 열차가 한 프레임에 0.48m 전진하면 반지름 0.965m인 구동륜은 약 0.497라디안만큼 회전한다. 이 각도로 두 바퀴의 크랭크핀 위치를 계산해 연결봉의 양 끝이 핀을 따라가게 했다. 굴뚝에서 뿜어져 나오는 연기와 배기음은 구동륜 한 바퀴에 네 번, 초당 약 7.6회로 맞췄다. 기적과 실린더 배수밸브에서 나오는 증기에는 각각 별도의 작동 시간을 줬다. [운동·촬영 설정](../src/photography.py) · [승무원과 증기](../src/train/life.py)
+4. **가까이 보이는 부품에는 깊이를 줬다.** 객차의 유리를 나무 창틀에서 약 11cm 안쪽에 넣었다. 카메라가 비스듬히 지나가면 창턱의 그림자 너머로 칸막이와 차양이 나타난다. 운전실에서는 화구문 틈으로 새어 나오는 빛이 화부의 손과 배관을 비춘다. 교각 위에는 보강판과 고정 볼트를 갖춘 받침을 얹고, 화강암은 수면에 닿아 젖는 부분의 색과 거칠기가 함께 달라지도록 했다. [객차 단면](../src/train/coaches.py) · [선로·교각](../src/forth/ironwork.py)
+5. **철골에 가리는 곳과 소리가 나는 순간을 확인했다.** 기관차를 따라가는 컷에서는 카메라와 차체의 여덟 지점 사이를 철골이 가리는지 102프레임 모두 검사했다. 구동륜 접사에서 난간이 연결봉을 가려 카메라를 난간 안쪽으로 옮겼다. 기적과 배수밸브 소리는 해당 장치에서 증기가 나오기 시작하는 프레임에 맞췄다. [102프레임 시야 검사](../scripts/check_scene.py) · [음향 제작 코드](../scripts/build_sound.py)
 
 ![왼쪽은 초기 기관차, 오른쪽은 수정본. 아래쪽 확대 이미지에서 보일러 얼룩과 연기실 받침의 곡선을 비교할 수 있다.](images/locomotive-comparison.jpg)
 
-*기준 장면의 172프레임. 카메라·조명·셔터·노출을 고정해 실루엣과 표면의 변화가 드러나게 했다. 배포 영상은 열차 속도와 카메라 경로를 새로 설정했다.* [비교 렌더 코드](../scripts/compare.py)
+*기준 장면의 172번째 프레임. 카메라·조명·셔터·노출을 그대로 두고 기관차의 윤곽과 표면을 비교했다. 완성 영상에서는 열차의 속도와 카메라 경로도 다시 정했다.* [비교 렌더 코드](../scripts/compare.py)
 
 ## 열 컷 살펴보기
 
-프레임은 1부터 시작하며 각 범위는 양 끝을 포함한다.
+프레임 번호는 1부터 세며, 표의 시작·끝 프레임은 모두 해당 컷에 들어간다.
 
-| 프레임 | 화면에서 확인할 부분 |
+| 프레임 | 두 컷의 동작과 구도 |
 | --- | --- |
-| 1–56 / 57–144 | 공구에 눌리며 짧고 넓어지는 리벳 머리 / 교각에서 양쪽으로 뻗어 만나는 철골 |
-| 145–230 / 231–332 | 선로 옆에서 카메라가 조금씩 방향을 바꾸는 사이 가까워지는 열차 / 차체와 함께 움직이며 바라보는 연기실문과 보일러 이음매 |
-| 333–410 / 411–476 | 구동륜 두 개를 잇는 연결봉 / 운전실의 압력계, 유리 수위계와 화부의 삽 |
-| 477–572 / 573–616 | 철골 사이로 보이는 기관차와 배기 / 강에서 올려다본 선로와 객차의 크기 |
-| 617–666 / 667–768 | 화강암 교각 위 받침판과 물때 / 교량의 세 탑이 차례로 겹쳐 보이는 포스만 전경 |
+| 1–56 / 57–144 | 유압 공구에 눌려 짧고 넓어지는 리벳 끝 / 주탑에서 양쪽으로 뻗고 중앙에서 연결되는 철골 |
+| 145–230 / 231–332 | 선로 옆 카메라를 향해 다가오는 기관차 / 열차와 나란히 달리며 보는 연실문과 보일러 이음매 |
+| 333–410 / 411–476 | 두 구동륜과 함께 움직이는 연결봉 / 운전실의 압력계와 유리 수위계, 화구 앞에서 일하는 화부 |
+| 477–572 / 573–616 | 철골 사이로 드러나는 기관차와 굴뚝에서 뿜어져 나오는 연기 / 수면 가까이에서 올려다본 선로와 객차 |
+| 617–666 / 667–768 | 화강암 교각 위의 받침판과 수면을 따라 남은 물때 / 포스만 너머로 교량의 세 탑이 겹쳐 보이는 전경 |
 
 [시공 장면](images/bridge-assembly.jpg) · [구동륜 접사](images/driving-wheels.jpg) · [운전실](images/footplate.jpg) · [교각 받침](images/pier-bearing.jpg) · [포스만 전경](images/estuary.jpg)
 
 [단계별 제작 과정과 코드 · 영어](production/workflow.md)
 
-## 열거나 다시 렌더하기
+## Blender 장면 열기와 렌더링
 
-저장소를 복제한 뒤 루트에서 `git lfs pull`을 실행하면 영상과 Blender 파일을 받을 수 있다. [완성 장면](../scenes/north-british-express.blend)을 열고 타임라인에서 위 프레임으로 이동하면 각 컷의 카메라 구도를 볼 수 있다. 아래 명령은 저장소 루트에서 실행한다.
+저장소를 복제한 뒤 루트에서 `git lfs pull`로 영상과 Blender 파일을 내려받는다. Blender에서 [완성 장면](../scenes/north-british-express.blend)을 열고 타임라인을 원하는 컷의 첫 프레임으로 옮기면 해당 카메라의 구도를 확인할 수 있다.
 
-Blender 5.2, FFmpeg의 `ffmpeg`와 `ffprobe`, NumPy와 Pillow가 설치된 Python을 준비한다. 지형 데이터는 들어 있으므로 일반 빌드에서는 지도를 다시 다운로드할 필요가 없다. 지도 서비스에서 지형을 다시 추출할 때만 SciPy와 mapbox-vector-tile이 추가로 필요하다.
+소스에서 다시 만들려면 Blender 5.2, NumPy와 Pillow가 설치된 Python, FFmpeg의 `ffmpeg`와 `ffprobe`가 필요하다. 아래 명령은 저장소 루트에서 실행한다. 저장소에 지형 데이터가 들어 있어 일반 빌드에서는 지도를 다시 받을 필요가 없다. 지도 서비스에서 지형을 새로 추출할 때만 SciPy와 mapbox-vector-tile을 추가로 설치한다.
 
 ```sh
-# 소스로 교량의 기준 장면과 완성 장면 생성
+# 소스에서 교량 기준 장면과 완성 장면 생성
 blender -b --python-exit-code 1 -P scripts/build_base.py
 blender -b --python-exit-code 1 -P scripts/build_scene.py
 
-# 제공된 완성 장면으로 다시 촬영할 때는 여기서 시작
+# 제공된 완성 장면을 렌더링할 때는 여기서 시작
 python scripts/render_film.py build/segments --width 3840 --height 2160
 python scripts/build_sound.py build/soundtrack.wav
 python scripts/assemble.py build/segments build/north-british-express.mp4 --audio build/soundtrack.wav
 ```
 
-구동륜의 움직임을 바꿀 때는 속도, 바퀴 반지름, 배기 박자를 함께 조정한다. 카메라만 바꿀 때는 같은 3D 장면을 다시 사용할 수 있다. [프로젝트 소스](../src/) · [제작 스크립트](../scripts/)
+열차 속도를 바꾸려면 한 프레임에 전진하는 거리와 구동륜 반지름을 기준으로 바퀴의 회전각과 배기 박자를 함께 조정한다. 촬영 각도만 바꿀 때는 같은 교량과 열차를 그대로 쓸 수 있다. [프로젝트 소스](../src/) · [제작 스크립트](../scripts/)
 
-## 출력과 실측
+## 영상 사양과 렌더 시간
 
-4K 마스터는 **3840×2160, 24fps, 768프레임**, 음향은 **48kHz 스테레오**다. Blender MCP가 AWS에서 4K 구간을 병렬 렌더했다. 최종 기관차 형상을 반영한 뒤쪽 624프레임은 작업 제출부터 마지막 결과 저장까지 **27분 5초**가 걸렸다. 앞 144프레임의 첫 제출부터 뒤쪽 구간 완료까지의 경과 시간은 **47분 52초**이며 수정 작업과 대기가 포함된다. 완성 구간 36개의 색보정·제목·음향 합성과 4K 인코딩에는 별도로 **3분 3초**가 걸렸다. 두 해상도의 배포 영상을 끝까지 디코딩해 프레임 시각, 빈 화면·반복 프레임, 음향 길이를 검사했다. [렌더·검수 실측 기록](production/performance.json)
+4K 마스터는 **3840×2160, 24fps, 768프레임**이며 음향은 **48kHz 스테레오**다. Blender MCP로 AWS의 GPU에 렌더 작업을 나눠 보냈다. 완성본에는 오프닝 144프레임을 담은 7개 구간과, 기관차 형상을 다듬은 뒤 다시 렌더링한 29개 구간을 사용했다. 뒤쪽 624프레임은 작업 제출부터 마지막 결과 저장까지 **27분 5초**가 걸렸다. 오프닝 작업을 처음 제출한 시점부터 두 번째 작업의 마지막 결과가 저장되기까지는 중간 수정과 대기를 포함해 **47분 52초**였다. 색보정·제목·음향 합성과 4K 인코딩에는 별도로 **3분 3초**가 걸렸다. 4K 마스터와 이를 축소한 1080p 배포본을 끝까지 디코딩해 프레임별 재생 시각과 음향 길이를 확인했다. 두 파일 모두 빈 화면이나 중복 프레임은 발견되지 않았다. [렌더·검수 실측 기록](production/performance.json)
+
+## 라이선스
+
+이 프로젝트에서 작성한 `scripts/`와 `src/`의 Python 코드는 **MIT 라이선스**로 배포한다. 상업적 사용과 수정·재배포가 가능하다. 코드 전체나 상당 부분을 배포할 때는 저작권과 이용 허락 문구를 함께 표시하면 된다. [MIT 라이선스 원문](../LICENSE)
+
+이 프로젝트의 영상·렌더 이미지·문서·음향 믹스와 직접 모델링한 Blender 장면 요소에는 **크리에이티브 커먼즈 저작자표시 4.0 국제(CC BY 4.0)**를 적용한다. 상업적으로 이용하거나 다른 작품에 맞게 수정·재배포할 수 있다. 사용할 때는 제작자를 ‘North British Express contributors’로 표시하고 라이선스 링크를 덧붙인다. 수정했다면 변경 사실도 밝힌다. [CC BY 4.0 원문](../LICENSES/CC-BY-4.0.txt)
+
+Blender 파일에 내장된 에셋을 비롯한 외부 자료에는 각 원작자의 이용 조건이 적용된다. 해당 자료를 배포할 때는 원래의 출처 표기도 함께 제공한다. OpenStreetMap에서 가져온 해안선과 토지 피복 데이터는 ODbL 1.0을 따른다. [외부 자료별 출처와 이용 조건](production/credits.md)

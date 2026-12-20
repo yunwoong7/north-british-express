@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="76" viewBox="0 0 160 76" fill="none" role="img" aria-labelledby="title">
+  <title id="title">North British Express — Forth Bridge cantilevers</title>
+  <g stroke="#ac4d37" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 42 21 18h4l23 24h8l21-29h6l21 29h8l23-24h4l16 24M5 42l16 14h4l23-14m8 0 21 16h6l21-16m8 0 23 14h4l16-14" stroke-width="3.4"/>
+    <path d="M21 18v38l4-38v38m52-43v45l6-45v45m52-40v38l4-38v38" stroke-width="2.3"/>
+    <path d="m9 37 5 11 1-20 6 28m4-38 7 33 2-24 6 19 1-11m19 2 3 10 5-22 3 28 6-40m6 0 6 40 3-28 5 22 3-10m19-2 1 11 6-19 2 24 7-33m4 38 6-28 1 20 5-11" stroke-width="1.8"/>
+    <path d="M4 42h152" stroke-width="2.8"/>
+  </g>
+  <g fill="#887c6e">
+    <path d="M18 58h10v4H18zm57 2h10v4H75zm57-2h10v4h-10z"/>
+  </g>
+</svg>
